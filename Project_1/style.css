@@ -1,0 +1,251 @@
+/* reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #222;
+}
+
+/* navbar */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background:white;
+}
+.logo{
+    color: #0d539e;
+    font-size: 26px;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+.nav-links a:hover{
+    color: #0d539e;
+}
+.nav-btn,
+.primary-btn,
+.cta-btn{
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+    display: inline-block;
+}
+.nav-btn,
+.primary-btn{
+    background: #0d539e;
+    color: white;
+}
+.nav-btn:hover,
+.primary-btn:hover{
+    background: #023163;
+}
+
+/* hero */
+.hero{
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                url("https://marketplace.canva.com/szBdE/MAEVO6szBdE/1/tl/canva-tourism-planning-and-equipment-needed-for-a-trip-on-map-MAEVO6szBdE.jpg") center/cover no-repeat;
+                color: white;
+}
+.hero-content{
+    max-width: 650px;
+}
+.tagline{
+    color: #9dc6f2;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+.hero h1{
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.hero h1 span{
+    color: #9dc6f2;
+}
+.hero-text{
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 520px;
+}
+
+/* destinations */
+.destinations{
+    padding: 80px 8%;
+    text-align: center;
+}
+.section-heading p,
+.about-content > p:first-child{
+    color: #0d539e;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+.section-heading h2{
+    font-size: 36px;
+    margin: 10px 0px 40px;
+}
+.destination-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.destination-card{
+    border-radius: 12px;
+    background-color: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    overflow: hidden;
+}
+.destination-card:hover{
+    transform: translateY(-10px);
+}
+.destination-card img{
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+.card-content{
+    padding: 22px;
+}
+.card-content h3{
+    margin-bottom: 10px;
+    font-size: 21px;
+}
+.card-content p{
+    color: #666;
+    line-height: 1.6;
+}
+
+/* about */
+.about{
+    padding: 80px 8%;
+    background: #f0faf7;
+    text-align: center;
+}
+.about-content{
+    max-width: 650px;
+    margin: auto;
+}
+.about h2{
+    font-size: 36px;
+    margin: 15px 0;
+}
+.about-content > p:nth-of-type(2){
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+.cta{
+    background: #0d539e;
+    padding: 70px 20px;
+    text-align: center;
+    color: white;
+}
+.cta h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+.cta p{
+    margin-bottom: 25px;
+}
+.cta-btn{
+    background: white;
+    color: #0d539e;
+}
+.cta-btn:hover{
+    background-color: #e5f5f0;
+}
+
+/* footer */
+footer{
+    background: #023163;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+footer h2{
+    color: #0d539e;
+    margin-bottom: 10px;
+}
+footer p{
+    color: #ccc;
+    margin: 8px 0;
+}
+.copyright{
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+/* tablet */
+@media (max-width:900px){
+    .navbar{
+        padding: 20px 5%;
+    }
+    .nav-links{
+        gap: 15px;
+    }
+    .destination-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .hero{
+        padding: 70px 5%;
+    }
+}
+
+/* mobile */
+@media (max-width:600px){
+   .navbar{
+    flex-direction: column;
+    gap: 15px;
+   }
+    .nav-btn{
+        display: none;
+    }
+    .hero{
+        min-height: 50px;
+        text-align: center;
+        justify-content: center;
+        padding: 60px 5%;
+    }
+    .hero-text{
+        font-size: 14px;
+    }
+    .destination-grid{
+        grid-template-columns: 1fr;
+    }
+    .section-heading h2,
+    .about h2{
+        font-size: 28px;
+    }
+    .cta h2{
+        font-size: 25px;
+    }
+    .destinations,
+    .about{
+        padding: 60px 5%;
+    }
+}
+
+
+
